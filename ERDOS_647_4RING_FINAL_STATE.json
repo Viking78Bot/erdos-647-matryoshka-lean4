@@ -1,0 +1,19 @@
+{
+  "problem": "Erdos647.erdos_647",
+  "prize": "£25",
+  "status": "HUNTING_360360_CUNNINGHAM_SIEVE",
+  "threads": 6,
+  "target_n": 1000000000000000000,
+  "verified_up_to_n": 98281135338946560,
+  "verified_log10_n": 16.9925,
+  "blocks_done": 260096,
+  "blocks_total": 2646449,
+  "wheel_bit_survivors": 2701296280,
+  "cunningham_prime_quadruples_tested": 101866469,
+  "solutions_gt_24_found": 0,
+  "tightest_quadruple_excess_seen": 4,
+  "tightest_quadruple_n": 4071940792920,
+  "tightest_quadruple_killer_shift_r": 24,
+  "elapsed_sec": 922.651,
+  "effective_n_per_sec": 1.0652e+14
+}

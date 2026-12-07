@@ -1,0 +1,11 @@
+{
+  "engine": "8-Ring 256-Bit Matryoshka Dyadic Layer Probe (up to 2^220)",
+  "layers": [
+    {"layer_bits": 66, "slice_n_span": 9.44662e+10, "sieve_survivors_of_262144": 3, "survival_ratio": 1.14441e-05, "q12_primes": 0, "sophie_germain_pairs": 0, "cunningham_4tuples": 0, "sec": 0.00188533},
+    {"layer_bits": 88, "slice_n_span": 9.44662e+10, "sieve_survivors_of_262144": 7, "survival_ratio": 2.67029e-05, "q12_primes": 2, "sophie_germain_pairs": 1, "cunningham_4tuples": 0, "sec": 0.00894208},
+    {"layer_bits": 110, "slice_n_span": 9.44662e+10, "sieve_survivors_of_262144": 8, "survival_ratio": 3.05176e-05, "q12_primes": 1, "sophie_germain_pairs": 1, "cunningham_4tuples": 0, "sec": 0.0100832},
+    {"layer_bits": 140, "slice_n_span": 9.44662e+10, "sieve_survivors_of_262144": 5, "survival_ratio": 1.90735e-05, "q12_primes": 1, "sophie_germain_pairs": 0, "cunningham_4tuples": 0, "sec": 0.0100637},
+    {"layer_bits": 180, "slice_n_span": 9.44662e+10, "sieve_survivors_of_262144": 2, "survival_ratio": 7.62939e-06, "q12_primes": 0, "sophie_germain_pairs": 0, "cunningham_4tuples": 0, "sec": 0.00334926},
+    {"layer_bits": 220, "slice_n_span": 9.44662e+10, "sieve_survivors_of_262144": 5, "survival_ratio": 1.90735e-05, "q12_primes": 1, "sophie_germain_pairs": 0, "cunningham_4tuples": 0, "sec": 0.0252826}
+  ]
+}

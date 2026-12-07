@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this formalization or computational verification in your research, please cite it as below."
+title: "Erdős Problem #647: Lean 4 Cunningham-Quadruple Structural Reduction and 8-Ring 256-Bit Matryoshka Verification Beyond 10^17"
+authors:
+  - family-names: "Shultsev"
+    given-names: "Dmitriy"
+version: 0.1.0
+date-released: 2026-12-07
+license: Apache-2.0
+repository-code: "https://github.com/Viking78Bot/erdos-647-matryoshka-lean4"
+keywords:
+  - Lean 4
+  - Mathlib
+  - Erdos Problem 647
+  - divisor function
+  - Cunningham chain
+  - segmented wheel sieve
